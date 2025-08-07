@@ -1,0 +1,32 @@
+{
+  "students": [
+    {
+      "id": "fad2",
+      "roll": "101",
+      "name": "Prashant Sharma ",
+      "city": "Bhopal ",
+      "salary": "100000"
+    },
+    {
+      "id": "c5ae",
+      "roll": "102",
+      "name": "Varsha Sharma ",
+      "city": "Bhopal ",
+      "salary": "100000"
+    },
+    {
+      "id": "a8a1",
+      "roll": "103",
+      "name": "Yash Sharma ",
+      "city": "Bhopal ",
+      "salary": "100000"
+    },
+    {
+      "id": "4086",
+      "roll": "104",
+      "name": "Sejal Sharma ",
+      "city": "Bhopal ",
+      "salary": "10000"
+    }
+  ]
+}
